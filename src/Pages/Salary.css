@@ -1,0 +1,132 @@
+.salary-container {
+  background: var(--card-bg);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-lg);
+  padding: 32px;
+  width: 100%;
+  max-width: 560px;
+}
+
+.salary-title {
+  text-align: center;
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 24px;
+  color: var(--text-primary);
+}
+
+.salary-inputs {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.salary-input {
+  padding: 14px 16px;
+  font-size: 16px;
+  border: 2px solid var(--border);
+  border-radius: var(--radius-sm);
+  background: white;
+  color: var(--text-primary);
+  transition: all 0.2s ease;
+}
+
+.salary-input:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.1);
+}
+
+.salary-input::placeholder {
+  color: var(--text-secondary);
+}
+
+.salary-calculate-btn {
+  width: 100%;
+  padding: 14px 24px;
+  font-size: 16px;
+  font-weight: 600;
+  border-radius: var(--radius-sm);
+  background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+  color: white;
+  margin-bottom: 24px;
+  transition: all 0.2s ease;
+}
+
+.salary-calculate-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow);
+}
+
+.salary-calculate-btn:active {
+  transform: translateY(0);
+}
+
+.salary-result {
+  padding: 24px;
+  background: linear-gradient(135deg, #f0f9ff 0%, #e0f2fe 100%);
+  border-radius: var(--radius-sm);
+}
+
+.salary-result h3 {
+  text-align: center;
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 20px;
+}
+
+.salary-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 0;
+  border-bottom: 1px solid #dbeafe;
+}
+
+.salary-row:last-child {
+  border-bottom: none;
+  padding-top: 16px;
+  margin-top: 8px;
+  border-top: 2px solid var(--primary);
+}
+
+.salary-row.deduction {
+  color: #dc2626;
+}
+
+.salary-row.total {
+  font-weight: 700;
+  font-size: 18px;
+  color: var(--primary);
+}
+
+.salary-label {
+  font-size: 14px;
+}
+
+.salary-value {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.salary-signatures {
+  margin-top: 32px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.signature-item {
+  text-align: center;
+}
+
+.signature-line {
+  width: 120px;
+  height: 2px;
+  background: var(--border);
+  margin: 8px auto 4px;
+}
+
+.signature-label {
+  font-size: 12px;
+  color: var(--text-secondary);
+}

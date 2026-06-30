@@ -1,0 +1,56 @@
+.temp-container {
+  background: var(--card-bg);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-lg);
+  padding: 32px;
+  width: 100%;
+  max-width: 440px;
+  text-align: center;
+}
+
+.temp-title {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 24px;
+  color: var(--text-primary);
+}
+
+.temp-input {
+  width: 100%;
+  padding: 14px 16px;
+  font-size: 16px;
+  border: 2px solid var(--border);
+  border-radius: var(--radius-sm);
+  background: white;
+  color: var(--text-primary);
+  margin-bottom: 24px;
+  text-align: center;
+  transition: all 0.2s ease;
+}
+
+.temp-input:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.1);
+}
+
+.temp-input::placeholder {
+  color: var(--text-secondary);
+}
+
+.temp-result {
+  padding: 24px;
+  background: linear-gradient(135deg, #fff4e6 0%, #ffe8cc 100%);
+  border-radius: var(--radius-sm);
+}
+
+.temp-result h3 {
+  font-size: 18px;
+  color: var(--text-secondary);
+  margin-bottom: 8px;
+}
+
+.temp-result .result-value {
+  font-size: 48px;
+  font-weight: 800;
+  color: #ea580c;
+}
