@@ -7,7 +7,7 @@ function Currency() {
 
  
   const convertor =
-    current === "" ? 0 : (Number(current) * 10000);
+    current === "" ? 0 : (Number(current) * 10500);
 
     return (  
         <div className="currency-container">
